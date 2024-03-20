@@ -10,9 +10,7 @@
 
 # Project Backlog
 
-<html>
-<body>
-<!--StartFragment-->
+
 Target Milestone | Status | Owner | Issue Link
 -- | -- | -- | --
 Sprint 1 | ➕ | Erick | Yocto Environment Setup
@@ -22,9 +20,7 @@ Sprint 2 | 🔴 | Erick | TBD
 Sprint 2 | 🔴 | TBD | TBD
 Sprint 3 | 🔴 | TBD | TBD
 
-<!--EndFragment-->
-</body>
-</html>Target Milestone	Status	Owner	Issue Link
+Target Milestone	Status	Owner	Issue Link
 Sprint 1	➕	Erick	[Yocto Environment Setup](https://github.com/ericksyndrome/Jetson-project/issues/1)
 Sprint 1	🔴	Erick	[Package XYZ1 Addition] TBD
 Sprint 1	❌	Erick	[TBD]TBD
