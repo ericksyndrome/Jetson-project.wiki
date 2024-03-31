@@ -10,9 +10,8 @@ The central goal of our project is to exemplify the integration of AI and comput
 # Project Motivation
 The motivation of the project is to demonstrate the practical implementation of AI and computer vision technologies on an embedded system using Docker. This showcases how such technologies can be efficiently deployed in real-world scenarios, offering a compact and cost-effective solution.
 
-
 # Block Diagram
-<Add this here>
+![Block Diagram](https://imgur.com/a/lEmysu8)
 
 # Keywords
 * DeepStream - DeepStream is a streaming analytics toolkit designed for constructing AI-powered applications. It ingests streaming data from various sources such as USB/CSI cameras, video files, or RTSP streams, and employs AI and computer vision techniques to extract insights from pixel data, enhancing environmental understanding.
