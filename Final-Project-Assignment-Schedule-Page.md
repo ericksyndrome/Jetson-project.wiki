@@ -13,10 +13,13 @@
 
 Target Milestone | Status | Owner | Issue Link
 -- | -- | -- | --
-Sprint 1 | ➕ | Erick | Yocto Environment Setup (https://github.com/ericksyndrome/Jetson-project/issues/1)
-Sprint 1 | 🔴 | Erick | TBD
-Sprint 1 | ❌ | Erick | TBD
-Sprint 2 | 🔴 | Erick | TBD
-Sprint 2 | 🔴 | TBD | TBD
-Sprint 3 | 🔴 | TBD | TBD
+Sprint 1 | ✔️ | Erick | Yocto Environment Setup (https://github.com/ericksyndrome/Jetson-project/issues/1)
+Sprint 1 | ✔️ | Shreeyash | (https://github.com/ericksyndrome/Jetson-project/issues/2)
+Sprint 1 | ✔️ | Shreeyash | https://github.com/ericksyndrome/Jetson-project/issues/3
+Sprint 2 | ✔️ | Erick | https://github.com/ericksyndrome/Jetson-project/issues/4
+Sprint 2 | ✔️ | Shreeyash | https://github.com/ericksyndrome/Jetson-project/issues/6
+Sprint 2 | ✔️ | Shreeyash | https://github.com/ericksyndrome/Jetson-project/issues/7
+Sprint 3 | ✔️ | Erick | https://github.com/ericksyndrome/Jetson-project/issues/7
+Sprint 3 | ✔️ | Erick | https://github.com/ericksyndrome/Jetson-project/issues/5
+Sprint 3 | ✔️ | Shreeyash | (https://github.com/ericksyndrome/Jetson-project/issues/8)
 
